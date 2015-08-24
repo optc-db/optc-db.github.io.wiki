@@ -12,3 +12,8 @@ ID(s) | Unit | Issue
 #636 | Pappug | Exact amount of HP healed at the end of the turn
 #646, #646 | Little Oars Jr. | Exact HP threshold required by his captain ability (currently: 30%)
 #691, #693-#696, #698-700 | Fodder | Exact cooldowns
+
+## To be fixed
+
+1. The calculator uses Good hits instead of lower-than-Good hits for Killer (doesn't really affect overall damage, but still)
+2. Need to figure out if and how static captain abilities stack with each other and with other non-static captain abilities
