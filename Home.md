@@ -11,8 +11,7 @@ ID(s) | Unit | Issue
 #614 | Zanbai | Exact HP threshold required by his captain ability (currently: 30%)
 #636 | Pappug | Exact amount of HP healed at the end of the turn
 #646, #646 | Little Oars Jr. | Exact HP threshold required by his captain ability (currently: 30%)
-#691, #693-#696, #698-700 | Fodder | Exact cooldowns
-#712, #713 | Gan Fall | Exact HP threshold required by his captain ability (currently: 70%)
+#712, #713 | Gan Fall | Exact HP threshold required by his captain ability (currently: 50%)
 #715, #716 | Konis | Exact HP threshold required by her captain ability (currently: 30%)
 
 ## To be fixed
