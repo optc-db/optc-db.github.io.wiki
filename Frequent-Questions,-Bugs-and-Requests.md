@@ -51,3 +51,9 @@
 **Q:** Add the number of sockets each character has in the character table
 
 **A:** Already there, under "slots". No, I'm not going to use "sockets" because a) it sounds hideous and b) it doesn't particularly make sense anyway (they're called "ability slots" in the Japanese version).
+
+***
+
+**Q:** Add something to help keeping track of the units I already have in my character log
+
+**A:** Already there, in the character table. You can either use the checkboxes in the main page or the one in each character's detail page.
