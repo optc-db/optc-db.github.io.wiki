@@ -17,5 +17,4 @@ ID(s) | Unit | Issue
 
 ## To be fixed
 
-1. The calculator uses Good hits instead of lower-than-Good hits for Killer (doesn't really affect overall damage, but still)
-2. Need to figure out if and how static captain abilities stack with each other and with other non-static captain abilities
+1. Need to figure out if and how static captain abilities stack with each other and with other non-static captain abilities
