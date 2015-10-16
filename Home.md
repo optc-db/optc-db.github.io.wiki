@@ -7,7 +7,6 @@ ID(s) | Unit | Issue
 #444, #445 | Carue | Exact HP threshold required by its captain ability (currently: 70%)
 #515, #516 | Heracles | Exact amount of HP healed at the end of the turn
 #567 | Big Pan | Exact amount of damage inflicted by his special
-#584 | Aisa | Exact debuff multipliers used
 #614 | Zanbai | Exact HP threshold required by his captain ability (currently: 30%)
 #636 | Pappug | Exact amount of HP healed at the end of the turn
 #646, #646 | Little Oars Jr. | Exact HP threshold required by his captain ability (currently: 30%)
