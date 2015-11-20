@@ -1,4 +1,4 @@
-## Missing/unconfirmed Data
+## Missing/Unconfirmed Data
 
 ID(s) | Unit | Issue
 ------ | ----- | -------
@@ -12,6 +12,9 @@ ID(s) | Unit | Issue
 #646, #646 | Little Oars Jr. | Exact HP threshold required by his captain ability (currently: 30%)
 #712, #713 | Gan Fall | Exact HP threshold required by his captain ability (currently: 50%)
 #715, #716 | Konis | Exact HP threshold required by her captain ability (currently: 30%)
+#806 | Smoker | Exact mechanics of the damage reduction
+#812 | Cerberus | Exact denfese reduction
+
 
 ## To be fixed
 
