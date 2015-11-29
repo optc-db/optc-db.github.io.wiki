@@ -24,6 +24,10 @@
 
 ## Frequently Requested Features
 
+**Q:** Add feature X to the calculator
+
+**A:** Check the operators (top-right corner). If there's already a way to do do something via operators, chances are I'm not going to implement it as a filter.
+
 **Q:** Add lock/binding/silence to the calculator
 
 **A:** Ctrl/Alt/Shift-click is your friend
