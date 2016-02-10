@@ -1,1 +1,17 @@
-TODO
+# First Steps
+
+Pretty much everything will be done in common/data
+
+The first thing to check is units.js
+
+in here we will find the list of Units listed by their ID, the ID of a row is the Number of that row minus 1.
+So Base Buggy is on line 39 but his ID is 38.
+
+If for some Reason we are missing Data on a few whole Units, you need to add Empty [] as a placehodler for them.
+
+Now to the Unit Info themselfes:
+Example:
+[ "Monkey D. Luffy", "STR", "Fighter", 2, 1, 5, 0, 5, 163, 42, 15, 8, 134, 68, 15, 1 ]
+is According to the form
+["Name","Type","Class",Stars,Cost,Combo,Slots,Max Level,EXP to Max, Min HP, Min ATK, Min RCV, Max HP, Max ATK, Max RCV]
+if the Unit has two Types add them like this: ["Type1","Type2"]
