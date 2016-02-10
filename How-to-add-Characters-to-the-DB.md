@@ -19,7 +19,9 @@ is According to the form
 
 	["Name","Type","Class",Stars,Cost,Combo,Slots,Max Level,EXP to Max, Min HP, Min ATK, Min RCV, Max HP, Max ATK, Max RCV,Complete Info?]
 
-if the Unit has two Types add them like this: ["Type1","Type2"]
+if the Unit has two Types add them like this: 
+
+     ["Type1","Type2"]
 
 if Complete info is set to 0, it will show up in the Data Gathering Tap, If it is 1 it won't
 
@@ -56,7 +58,9 @@ We also only care about Captain Abilities that modify Stats, so there is no entr
 The Min And Max Cooldowns are saved in cooldowns.js (What a surprise)
 
 It's also pretty straight forward, each Character has an entry, if he has no Specials it has to be set to null, otherwise
-      [ MAX, MIN ]
+
+     [ MAX, MIN ]
+
 ## Evolutions
 Does your Character Evolve? If yes what does he need to evolve?
 
@@ -76,3 +80,26 @@ otherwise it is like this:
 		evolution: [ ID of Evolution, ID of Evolution ],
 		evolvers: [ [ ID of Evolver for first Evolution, ID of Evolver for first Evolution ], [ ID of Evolver for second Evolution ] ]
 	},
+
+## Families
+Whichever Family the Units belongs to, AFAIK usable for Sockets
+If there is no other similar Unit set it to null
+
+otherwise
+
+     "The common family name"
+
+## Flags
+Most units have Flags to make them sortable
+
+     ID: {TAG: value}
+
+Here is a list of Flags I found so far and what they mean
+
+Flag | Explanation 
+------ | -----
+global | whether the unit has arrived on Global yet 
+rr | if the unit is obtainale through rare recruit
+rro | if the unit is aailable through rare recruit only
+lrr | If the unit is in rare recruit for a limited time only
+special | If it's a special one time promotion character
