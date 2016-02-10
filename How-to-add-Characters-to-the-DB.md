@@ -11,7 +11,13 @@ If for some Reason we are missing Data on a few whole Units, you need to add Emp
 
 Now to the Unit Info themselfes:
 Example:
+
 [ "Monkey D. Luffy", "STR", "Fighter", 2, 1, 5, 0, 5, 163, 42, 15, 8, 134, 68, 15, 1 ]
+
 is According to the form
-["Name","Type","Class",Stars,Cost,Combo,Slots,Max Level,EXP to Max, Min HP, Min ATK, Min RCV, Max HP, Max ATK, Max RCV]
+
+["Name","Type","Class",Stars,Cost,Combo,Slots,Max Level,EXP to Max, Min HP, Min ATK, Min RCV, Max HP, Max ATK, Max RCV,Complete Info?]
+
 if the Unit has two Types add them like this: ["Type1","Type2"]
+
+if Complete info is set to 0, it will show up in the Data Gathering Tap, If it is 1 it won't
