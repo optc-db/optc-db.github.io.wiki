@@ -61,6 +61,18 @@ It's also pretty straight forward, each Character has an entry, if he has no Spe
 
      [ MAX, MIN ]
 
+***
+**Specials**
+If your New Special somehow changes stats or damage, so basicly Class/type/orb boosters.
+
+    916: {
+		atk: function(p) { return p.unit.class.has("Knowledge") ? 1.5 : 1; },
+		rcv: function(p) { return p.unit.class.has("Knowledge") ? 1.5 : 1; },
+		type: "class"
+	}
+
+Same as Captain Abilities, check existing specials to see if you can repurpose them.
+The type is used so that only one class/type boost is active at the same time, there also are warnings you can use
 ## Evolutions
 Does your Character Evolve? If yes what does he need to evolve?
 
@@ -103,3 +115,23 @@ rr | if the unit is obtainale through rare recruit
 rro | if the unit is aailable through rare recruit only
 lrr | If the unit is in rare recruit for a limited time only
 special | If it's a special one time promotion character
+
+## Tandems
+Remember Tandems? Neither do I, but they still show up every now and them, but they are simple to add.
+Edit tandems.js
+
+    {
+        "name": "Tandem Name",
+        "desc": "Tandem Description",
+        "units": [ ID of Unit 1, ID of Unit 2, ... ]
+    }
+
+## Extra Note: Zombies
+If your new Captain Ability enables Zombiing you also need to edit zombies.js
+
+    ID: { 
+        type: 'healer OR zombie OR reducer',
+        multiplier: 4 //If healer and he recovers X amount of RCV | if reducer how much damage he takes (1 - reduction)
+        amount: 1000 //If healer and has a static heal
+        treshold: 0.3 //If zombie how much HP you need to have left in % to survive | if reducer how much HP you need to have to trigger the reduction
+    }
