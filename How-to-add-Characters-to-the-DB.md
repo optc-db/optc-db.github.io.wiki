@@ -36,3 +36,43 @@ You will have to add them like this:
 		specialNotes: "Additional Notes for the Special"
 	},
 
+
+***
+**Captain Ability**
+
+To make the aptain Ability work in the Calcaulator we also have to add it to captains.js
+
+    8: {
+		atk: function(p) { return p.unit.type == "DEX" ? 2 : 1; },
+                rcv: function(p) { return p.unit.type == "DEX" ? 1.2 : 1; },
+		hp: function(p) { return p.unit.type == "DEX" ? 2 : 1; }
+	},
+
+Your best bet here is to find a Unit that has a similiar Captain Ability, and adjust it accordingly.
+We also only care about Captain Abilities that modify Stats, so there is no entry for  Heals in there.
+
+***
+**Cooldowns**
+The Min And Max Cooldowns are saved in cooldowns.js (What a surprise)
+
+It's also pretty straight forward, each Character has an entry, if he has no Specials it has to be set to null, otherwise
+      [ MAX, MIN ]
+## Evolutions
+Does your Character Evolve? If yes what does he need to evolve?
+
+If there is only one Evolution
+
+
+    ID: {
+		evolution: ID of Evolution,
+		evolvers: [ ID of Evolver, ID of Evolver]
+	},
+
+
+otherwise it is like this:
+
+
+    ID: {
+		evolution: [ ID of Evolution, ID of Evolution ],
+		evolvers: [ [ ID of Evolver for first Evolution, ID of Evolver for first Evolution ], [ ID of Evolver for second Evolution ] ]
+	},
