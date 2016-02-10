@@ -135,3 +135,12 @@ If your new Captain Ability enables Zombiing you also need to edit zombies.js
         amount: 1000 //If healer and has a static heal
         treshold: 0.3 //If zombie how much HP you need to have left in % to survive | if reducer how much HP you need to have to trigger the reduction
     }
+
+## GameWith Link
+Since GW has no logical linking system we also need a table for that
+
+Check out gw.js and just keep on adding the respective gamewith id
+
+So for G3 check the GW link: http://xn--pck6bvfc.gamewith.jp/article/show/4005
+
+You will have to add the id "4005" in Position 217 of that really long array. 
