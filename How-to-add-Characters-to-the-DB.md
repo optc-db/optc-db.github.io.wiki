@@ -17,13 +17,13 @@ Example:
 
 is According to the form
 
-	["Name","Type","Class",Stars,Cost,Combo,Slots,Max Level,EXP to Max, Min HP, Min ATK, Min RCV, Max HP, Max ATK, Max RCV,Complete Info?]
+	["Name","Type","Class",Stars,Cost,Combo,Slots,Max Level,EXP to Max, Min HP, Min ATK, Min RCV, Max HP, Max ATK, Max RCV,Growth Rate]
 
 if the Unit has two Types add them like this: 
 
      ["Type1","Type2"]
 
-if Complete info is set to 0, it will show up in the Data Gathering Tap, If it is 1 it won't
+Growth Rate is still kind of a mystery to me, but depending on the value Units gain stats, if set to 0 it will show up as needing more info. I guess that the original OPTC Guy had some kind of Table where he calculated it by comparing values.
 
 ## Captain/Special Description
 
