@@ -126,6 +126,13 @@ Edit tandems.js
         "units": [ ID of Unit 1, ID of Unit 2, ... ]
     }
 
+## Alliases
+Starting from the Other Name feature there is now a specific way to set up Aliases
+
+    ID: ['Name in Japanese', 'Name in French','Alias 1', 'Alias 2']
+
+All of them will be searchable but the first will show up as the Japanese Name in the detail view, second as french, everything else as others
+
 ## Extra Note: Zombies
 If your new Captain Ability enables Zombiing you also need to edit zombies.js
 
@@ -144,6 +151,3 @@ Check out gw.js and just keep on adding the respective gamewith id
 So for G3 check the GW link: http://xn--pck6bvfc.gamewith.jp/article/show/4005
 
 You will have to add the id "4005" in Position 217 of that really long array. 
-
-## Alliases
-In the future I will probably also add all the JPN/FR names to the alliases.js to make them searchable
